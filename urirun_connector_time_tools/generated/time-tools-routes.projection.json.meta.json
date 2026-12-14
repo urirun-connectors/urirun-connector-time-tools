@@ -1,0 +1,23 @@
+{
+  "artifactSha256": "sha256:19d437c8e34e01dc501cf125e86cc8889d947af2b605ccb63b482ec75e574f7f",
+  "entryCount": 2,
+  "extraArtifacts": [
+    {
+      "artifactSha256": "sha256:b5091f84133f06caa0e8b1df6467997a926759ee2f0dc1a71a1ebb234a1dd0c1",
+      "format": "toon@1",
+      "path": "urirun_connector_time_tools/generated/time-tools-routes.toon"
+    }
+  ],
+  "generator": {
+    "name": "wellmanifest-registry",
+    "version": "0.1.0"
+  },
+  "projectionId": "TIME_TOOLS_ROUTES_V1",
+  "schema": "wellmanifest.registry/sidecar/v1",
+  "semanticSha256": "sha256:230a9dda1a1b454073bd78b406ff5cf0ce81963625d186709cd7f366aef7c211",
+  "source": "urirun_connector_time_tools/connector.registry.policy",
+  "specSha256": "sha256:c85e10feda7fb95e615e1febff82f69fcbcf2724ffab92b5aa264b53aae00097",
+  "target": "urirun_connector_time_tools/generated/time-tools-routes.projection.json",
+  "targetFormat": "repo-json@1",
+  "targetSchema": "wellmanifest.registry/connectors/v1"
+}
